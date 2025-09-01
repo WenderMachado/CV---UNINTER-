@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.min.css">
+  <link rel="icon" href="simbol.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <script src="Js/SwitchTheme.js" defer></script>
+  <meta name="description" content="Desenvolvedor Full Stack JavaScript">
+  <title>Cv - Initial - Uninter</title>
+</head>
+
+<body data-theme="light">
+  <!-- Cabeçalho e navegação interna como pedido no pdf. -->
+  <header class="header">
+    <img src="img/svg nome.svg" alt="Wender Machado" class="name-svg" width="200" height="50">
+    <nav>
+      <ul class="header-menu">
+        <li><a href="#hero-introducao">Sobre</a></li>
+        <li><a href="#Experiencia">Experiênca</a></li>
+        <li><a href="#Formacao">Formação</a></li>
+        <li><a href="#Contato">Contato</a></li>
+
+      <div class="toggle-wrap">
+        <input type="checkbox" id="bw-toggle" class="toggle" onchange="swithTheme()" />
+        <label for="bw-toggle" class="toggle-label" aria-label="Alternar tema"></label>
+      </div>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main class="hero-introducao">
+
+    <img src="/img/foto otmizada.jpg" alt="FotoDoAutor" class="author" width="318" height="470">
+    <div>
+      <h1>Desenvolvedor Front End,  </h1>
+      <p>Localizado em Savador/BA 🏖️ 
+      Crio apliações simples com todo o escopo Javascrip, com tecnologias como React e TypeScript</p>
+    </div>
+
+  </main>
+
+  <section class="experiencia" aria-label="Experiênca" id="Experiencia">
+    <h2 class="sub-titulo">EXPERIÊNCIA</h2>
+
+    <div>
+
+      <p class="exp-texto">Desenvolvo projetos utilizando <strong>JavaScript</strong>, <strong>TypeScript</strong>, <strong>React</strong>, <strong>Node</strong> e <strong>SQL</strong></p>
+     
+      <div class="empresa">
+        <span class="empresa-ano">2025</span>
+        <h3 class="empresa-titulo">Nutri IA</h3>
+        <span class="empresa-titulo">Desenvolvedor Full stack</span>
+        <p class="empresa-paragrafo">Desenvolvo projetos  utilizando JavaScript, TypeScript, React, Node e SQL</p>
+        <ul class="empresa-habilidades">
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Next.Js</li>
+          <li>Node</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+
+      <div class="empresa">
+        <span class="empresa-ano">2025</span>
+        <h3 class="empresa-titulo">MC Creed</h3>
+        <span class="empresa-titulo">Voluntário</span>
+        <p class="empresa-paragrafo">Voluntário, desenvolvi junto com um grupo um projeto de inovação e atualização digital para nosa cidade</p>
+        <ul class="empresa-habilidades">
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Next.Js</li>
+          <li>Node</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+
+      <div class="empresa">
+        <span class="empresa-ano">2025</span>
+        <h3 class="empresa-titulo">Ambev</h3>
+        <span class="empresa-titulo">Aprendiz Gente/Gestão</span>
+        <p class="empresa-paragrafo">Atuação com análise de processos de gestão e de segurança.</p>
+        <ul class="empresa-habilidades">
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Next.Js</li>
+          <li>Node</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="formacao" id="Formacao" aria-label="Formação">
+    <div class="formacao-container">
+      <h2 class="sub-titulo">Formação</h2>
+      
+      <div>
+        
+        <p class="formacao-texto"> Minha mais recente experiencia academica é o meu <strong>Tecnologo</strong> 🎓 em <strong>Analise e Desenvolvimento de Sistemas.</strong> Além disso me mantenho sempre atualizado com cursos intensivos online.</p>
+        <ul class="faculdade-lista">
+          
+          <li class="faculdade">
+            <span class="faculdade-tipo">Tecnologo</span>
+            <h3 class="faculdade-curso">Analise e Desenvolvimento de Sistemas</h3>
+            <span class="faculdade-instituicao">Uninter</span>
+          </li>
+          
+          <li class="faculdade">
+            <span class="faculdade-tipo">Curso</span>
+            <h3 class="faculdade-curso">Full Stack Developer JavaScript</h3>
+            <span class="faculdade-instituicao">One Bit Code</span>
+          </li>
+        </ul>
+        
+        <div class="formacao-extra">
+          
+          <div class="cursos">
+            <h3>Cursos intensivos</h3>
+            <ul>
+              <li>Meta For Developers <span>56h</span></li>
+              <li>CX 50 Havard <span>76h</span></li>
+            </ul>
+            
+          </div>
+          <div class="formacao-extra">
+            
+            <div class="idiomas">
+              <h3>Idiomas</h3>
+              <ul>
+                <li>Português <span>/nativo</span></li>
+                <li>Inglês <span>/A2</span></li>
+              </ul>
+            </div>
+            
+            
+          </div>
+          
+        </div>
+      </div>
+        
+  </section>
+
+
+  Página com meus contatos, e implementação de último link
+  <footer class="footer" id="Contato">
+    <div class="footer-container">
+      <p class="footer-texto">Estou disponivel para novos projetos no momento.</p>
+      <ul class="footer-contato">
+        <li>devwendermachado@gmail.com</li>
+        <li>(74) 98871-2959 </li>
+        <li><a href="https://www.linkedin.com/in/wender-machado/">linkedin/wender</a></li>
+        <label for="email-send" class="footer-texto">Me mande um email - </label>
+        <input type="email" id="email-send">
+      </ul>
+      <p class="copy">Alguns Direitos reservados ©</p>
+    </div>
+  </footer>
+</body>
+</html>
